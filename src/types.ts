@@ -1,21 +1,3 @@
-export interface EquityGrant {
-  shares: number;
-  strikePrice: number;
-  vestingYears: number;
-  cliffMonths: number;
-  vestingFrequency: 'monthly' | 'quarterly' | 'yearly';
-}
-
-export interface CompanyInfo {
-  valuation: number;
-  totalShares: number;
-}
-
-export interface FutureScenario {
-  exitValuation: number;
-  dilutionPercent: number;
-}
-
 export interface Calculations {
   ownershipPercent: number;
   currentSharePrice: number;
